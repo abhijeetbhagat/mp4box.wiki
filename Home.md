@@ -1,10 +1,11 @@
 Welcome to the mp4box wiki!
 
-FetchingT samples:
+Fetching samples:
 Chunks- set of time-ordered samples.
 Sample- an audio or video unit 
 
-stco- box containing chunk offsets w.r.t. the 
+stco- box containing chunk offsets w.r.t. the beginning of the file.
+
 
 1. 
 
